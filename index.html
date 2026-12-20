@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Royal Software Technology</title>
+<meta name="description" content="Royal Software Technology — web, mobile, UI/UX, dashboards and API integrations.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg style="display:none"><symbol id="crown" viewBox="0 0 48 40"><path d="M4 12l9 9 11-17 11 17 9-9-4 24H8z" fill="currentColor"/><circle cx="4" cy="11" r="3" fill="currentColor"/><circle cx="24" cy="4" r="3" fill="currentColor"/><circle cx="44" cy="11" r="3" fill="currentColor"/></symbol></svg>
+<a class="skip" href="#main" data-i18n="skip"></a>
+<header class="nav"><div class="wrap bar">
+ <a class="brand" href="index.html#top"><svg width="30" height="26"><use href="#crown"/></svg><span>Royal Software</span></a>
+ <nav id="menu">
+  <a href="index.html#about" data-i18n="n_about"></a><a href="index.html#services" data-i18n="n_services"></a><a href="index.html#build" data-i18n="n_build"></a><a href="index.html#process" data-i18n="n_process"></a><a href="index.html#work" data-i18n="n_work"></a><a href="index.html#reviews" data-i18n="n_reviews"></a><a href="index.html#faq" data-i18n="n_faq"></a><a href="index.html#contact" data-i18n="n_contact"></a>
+ </nav>
+ <div class="tools">
+  <button id="lang" aria-label="Language">EN</button>
+  <button id="theme" aria-label="Theme"><span class="sun">☀</span><span class="moon">☾</span></button>
+  <button id="burger" aria-label="Menu">☰</button>
+ </div>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap hgrid">
+ <div>
+  <h1 data-i18n="h_title"></h1>
+  <p class="lead" data-i18n="h_sub"></p>
+  <div class="cta"><a class="btn gold" href="#contact" data-i18n="h_cta1"></a><a class="btn ghost" href="#work" data-i18n="h_cta2"></a></div>
+  <p class="verbs" data-i18n="h_verbs"></p>
+ </div>
+ <div class="stage" aria-hidden="true">
+  <div class="halo"></div>
+  <div class="win"><div class="dots"><i></i><i></i><i></i></div>
+   <div class="ui"><b class="h1"></b><b class="h2"></b><div class="row"><span></span><span></span><span></span></div><div class="chart"><i style="--v:40%"></i><i style="--v:65%"></i><i style="--v:50%"></i><i style="--v:85%"></i><i style="--v:70%"></i><i style="--v:100%"></i></div></div></div>
+  <div class="phone"><b></b><span></span><span></span><em></em></div>
+  <svg class="bigcrown" width="86" height="72"><use href="#crown"/></svg>
+  <span class="chip c1">Laravel</span><span class="chip c2">Flutter</span><span class="chip c3">React</span>
+ </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>UI/UX</span><span>Software</span><span>Web</span><span>Mobile</span><span>API</span><span>E-Commerce</span><span>B2B · B2C</span><span>Dashboards</span><span>UI/UX</span><span>Software</span><span>Web</span><span>Mobile</span><span>API</span><span>E-Commerce</span><span>B2B · B2C</span><span>Dashboards</span></div></div>
+
+<section id="about"><div class="wrap">
+ <h2 data-i18n="a_title"></h2>
+ <div class="agrid">
+  <p class="big" data-i18n="a_text"></p>
+  <div class="mv">
+   <article class="card"><h3 data-i18n="a_mis_t"></h3><p data-i18n="a_mis"></p></article>
+   <article class="card"><h3 data-i18n="a_vis_t"></h3><p data-i18n="a_vis"></p></article>
+  </div>
+ </div>
+<img class="wide" data-img="p0-d" src="assets/p0-d.svg" alt="Royal Software dashboard interface" loading="lazy" width="1200" height="760">
+</div></section>
+
+<section id="services"><div class="wrap"><h2 data-i18n="s_title"></h2><p class="sub" data-i18n="s_sub"></p><div class="sgrid" id="svc"></div></div></section>
+
+<section id="build"><div class="wrap">
+ <h2 data-i18n="b_title"></h2><p class="sub" data-i18n="b_sub"></p>
+ <div class="bento">
+  <article class="card b1"><h3 data-i18n="b1"></h3><p data-i18n="b1d"></p><ul data-i18n-list="b1l"></ul></article>
+  <article class="card b2"><h3 data-i18n="b2"></h3><p data-i18n="b2d"></p><ul data-i18n-list="b2l"></ul></article>
+  <article class="card b3"><h3 data-i18n="b3"></h3><p data-i18n="b3d"></p><ul data-i18n-list="b3l"></ul></article>
+  <article class="card b4"><h3 data-i18n="b4"></h3><p data-i18n="b4d"></p><ul data-i18n-list="b4l"></ul></article>
+ </div>
+</div></section>
+
+<section class="alt"><div class="wrap"><h2 data-i18n="y_title"></h2><div class="ygrid" id="why"></div></div></section>
+
+<section id="process"><div class="wrap">
+ <h2 data-i18n="p_title"></h2>
+ <ol class="steps" data-i18n-steps="p_steps"></ol>
+</div></section>
+
+<section id="work"><div class="wrap">
+ <h2 data-i18n="w_title"></h2><p class="sub" data-i18n="w_sub"></p>
+ <div class="projects" id="projects"></div>
+</div></section>
+
+<section class="alt"><div class="wrap"><h2 data-i18n="k_title"></h2><div class="kgrid" id="tech"></div></div></section>
+
+<section id="reviews"><div class="wrap"><h2 data-i18n="r_title"></h2><p class="sub" data-i18n="r_sub"></p><div class="rgrid" id="revs"></div></div></section>
+
+<section class="band"><div class="wrap"><h2 data-i18n="cta_t"></h2><a class="btn gold" href="#contact" data-i18n="h_cta1"></a></div></section>
+
+<section id="faq"><div class="wrap narrow">
+ <h2 data-i18n="f_title"></h2>
+ <div id="faqs"></div>
+</div></section>
+
+<section id="contact"><div class="wrap cgrid">
+ <div>
+  <h2 data-i18n="c_title"></h2><p class="sub" data-i18n="c_sub"></p>
+  <ul class="info"><li><span data-i18n="c_loc_l"></span><b data-i18n="c_loc"></b></li><li><span data-i18n="c_ph_l"></span><b dir="ltr">+966 56 003 7590</b></li></ul>
+ </div>
+ <form id="form" class="card" novalidate>
+  <label><span data-i18n="f_name"></span><input name="n" required autocomplete="name"></label>
+  <label><span data-i18n="f_mail"></span><input name="e" type="email" required autocomplete="email" dir="ltr"></label>
+  <label><span data-i18n="f_phone"></span><input name="p" type="tel" autocomplete="tel" dir="ltr"></label>
+  <label><span data-i18n="f_msg"></span><textarea name="m" rows="4" required></textarea></label>
+  <button class="btn gold" type="submit" data-i18n="f_send"></button>
+  <p class="note" id="note" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap fgrid">
+ <div><a class="brand" href="index.html#top"><svg width="30" height="26"><use href="#crown"/></svg><span>Royal Software</span></a><p data-i18n="foot"></p></div>
+ <p class="copy">© <span id="yr"></span> Royal Software Technology</p>
+</div></footer>
+<script src="images.js"></script>
+<script src="content.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
